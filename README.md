@@ -1,4 +1,18 @@
 # Ansible Module for GNS3
+
+> [!WARNING]
+> **This collection is archived and no longer maintained.**
+>
+> `davidban77.gns3` is no longer developed, and issues and pull requests are closed. Versions
+> already on [Ansible Galaxy](https://galaxy.ansible.com/davidban77/gns3) stay installable, but no
+> fixes are coming, and the collection is known to have problems with recent Ansible releases.
+> It depends on [gns3fy](https://github.com/davidban77/gns3fy), which is archived as well.
+>
+> If you depend on it, pin the version you use or fork the repository. Several community forks
+> are active on GitHub, but they are not maintained or endorsed by this project.
+>
+> Thank you to everyone who used, reported issues on, and contributed to this collection.
+
 [Ansible-Galaxy collections](https://galaxy.ansible.com/davidban77/gns3) repository for GNS3 Server REST API using [gns3fy - see the docs](https://davidban77.github.io/gns3fy/).
 
 ## Installation
